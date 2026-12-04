@@ -1,0 +1,10 @@
+Overview first render, cold page (ms): 184
+Eight views at 320, 390, 768, 1440 and 1920 px; active run consistent across run-aware views
+A2 actual touch hit test and reset: 320
+A2 actual touch hit test and reset: 390
+A2 actual touch hit test and reset: 768
+A2 actual touch hit test and reset: 1440
+A2 actual touch hit test and reset: 1920
+Three active playback unmounts, chart disposal, and lazy geographic renderer verified
+Presentation, Atlas, what-if, archive studies, six downloads, replay, partial plan, and offline API state verified
+All checks completed with non-loopback browser requests blocked

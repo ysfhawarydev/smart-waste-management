@@ -1,0 +1,46 @@
+{
+  "name": "wasteflow-dashboard",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19 || >=22.12"
+  },
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "5.3.0",
+    "@radix-ui/react-slot": "1.2.3",
+    "@tanstack/react-query": "5.104.5",
+    "class-variance-authority": "0.7.1",
+    "echarts": "5.6.0",
+    "framer-motion": "12.43.0",
+    "lucide-react": "0.468.0",
+    "maplibre-gl": "5.24.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@tailwindcss/vite": "4.3.3",
+    "@types/geojson": "7946.0.16",
+    "@types/node": "24.19.2",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "@vitejs/plugin-react": "5.2.0",
+    "eslint": "9.39.5",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "jsdom": "27.4.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.73.0",
+    "vite": "7.3.7",
+    "vitest": "4.1.12"
+  }
+}
