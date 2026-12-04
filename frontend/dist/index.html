@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#17211f" />
+    <script>
+      const system = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      let preference;
+      try { preference = localStorage.getItem("wasteflow-theme"); } catch {}
+      document.documentElement.dataset.theme = preference === "light" || preference === "dark" ? preference : system;
+    </script>
+    <title>WasteFlow · Collection Operations</title>
+    <meta name="description" content="WasteFlow municipal collection planning and operations research workspace." />
+    <script type="module" crossorigin src="/assets/index-C9Ui4HR3.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-C_Mb8yIj.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

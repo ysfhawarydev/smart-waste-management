@@ -1,0 +1,2259 @@
+{
+  "experiment_id": "72231a554b1acf4b0212",
+  "state": "completed",
+  "manifest": {
+    "protocol_version": "wasteflow-phase3-v1",
+    "execution_mode": "fixture",
+    "spec": {
+      "scenario": {
+        "mode": "fixture",
+        "day_type": null,
+        "reference_date": null,
+        "demand_multiplier": 1.0,
+        "areas": [],
+        "trucks": [],
+        "algorithms": {
+          "assignment": "ga",
+          "routing": "aco",
+          "ga": {
+            "pop_size": 40,
+            "generations": 80,
+            "crossover_rate": 0.8,
+            "mutation_rate": 0.15
+          },
+          "aco": {
+            "n_ants": 10,
+            "n_iterations": 25,
+            "alpha": 1.0,
+            "beta": 2.0,
+            "rho": 0.1,
+            "patience": 10,
+            "q": 1.0,
+            "elitist_weight": 1.0
+          }
+        }
+      },
+      "kind": "baselines",
+      "seeds": [
+        42,
+        43,
+        44
+      ],
+      "parameter": null,
+      "levels": []
+    },
+    "dataset": {
+      "kind": "fixture",
+      "source": "Hand-calculated two-area test fixture",
+      "detail": "Synthetic distances and demand",
+      "sha256": null
+    },
+    "matrix": {
+      "kind": "fixture",
+      "source": "Hand-calculated two-area test fixture",
+      "detail": "Synthetic distances and demand",
+      "sha256": null
+    },
+    "directed_matrix_sha256": "97cdd0762fbbe33fa02e5f8b43d52f050d244a0b658f5d12fb9a87f6ca5c069c",
+    "model_artifact": null,
+    "planning_demand_source": {
+      "kind": "fixture",
+      "source": "Hand-calculated two-area test fixture",
+      "detail": "Synthetic distances and demand",
+      "sha256": null
+    },
+    "reference_demand_source": {
+      "kind": "fixture",
+      "source": "Hand-calculated two-area test fixture",
+      "detail": "Synthetic distances and demand",
+      "sha256": null
+    },
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3"
+    },
+    "team_algorithm_hashes": {
+      "GA/ga_algorithm.py": "bb9a56af65e7b006864c9a34511ae3f49af59fbc88784ae0d10db09234b270be",
+      "ACO/src/aco/aco_algorithm.py": "34dfaae053e8a15cc62c0002b5fa51b4616d66019cf6d3bb91bf481215a47e75",
+      "ACO/src/aco/nearest_neighbor.py": "fccad68aae8875203bd6bc601fce76b2f3dcfda6e5989bbe37368836bd356f22"
+    },
+    "scenario_fingerprint": "bc9d9735c70cefc974c73d938f1884832d6baedde998fe1f5caeab746771a597",
+    "variants": [
+      {
+        "id": "round_robin+nearest_neighbor",
+        "algorithms": {
+          "assignment": "round_robin",
+          "routing": "nearest_neighbor",
+          "ga": {
+            "pop_size": 40,
+            "generations": 80,
+            "crossover_rate": 0.8,
+            "mutation_rate": 0.15
+          },
+          "aco": {
+            "n_ants": 10,
+            "n_iterations": 25,
+            "alpha": 1.0,
+            "beta": 2.0,
+            "rho": 0.1,
+            "patience": 10,
+            "q": 1.0,
+            "elitist_weight": 1.0
+          }
+        },
+        "fleet": [
+          {
+            "truck_id": "T1",
+            "capacity_kg": 10.0,
+            "cost_per_km_egp": 2.0,
+            "max_range_km": 17.0,
+            "active": true,
+            "status": "Active"
+          }
+        ],
+        "forecast_error": "none"
+      },
+      {
+        "id": "ga+nearest_neighbor",
+        "algorithms": {
+          "assignment": "ga",
+          "routing": "nearest_neighbor",
+          "ga": {
+            "pop_size": 40,
+            "generations": 80,
+            "crossover_rate": 0.8,
+            "mutation_rate": 0.15
+          },
+          "aco": {
+            "n_ants": 10,
+            "n_iterations": 25,
+            "alpha": 1.0,
+            "beta": 2.0,
+            "rho": 0.1,
+            "patience": 10,
+            "q": 1.0,
+            "elitist_weight": 1.0
+          }
+        },
+        "fleet": [
+          {
+            "truck_id": "T1",
+            "capacity_kg": 10.0,
+            "cost_per_km_egp": 2.0,
+            "max_range_km": 17.0,
+            "active": true,
+            "status": "Active"
+          }
+        ],
+        "forecast_error": "none"
+      },
+      {
+        "id": "round_robin+aco",
+        "algorithms": {
+          "assignment": "round_robin",
+          "routing": "aco",
+          "ga": {
+            "pop_size": 40,
+            "generations": 80,
+            "crossover_rate": 0.8,
+            "mutation_rate": 0.15
+          },
+          "aco": {
+            "n_ants": 10,
+            "n_iterations": 25,
+            "alpha": 1.0,
+            "beta": 2.0,
+            "rho": 0.1,
+            "patience": 10,
+            "q": 1.0,
+            "elitist_weight": 1.0
+          }
+        },
+        "fleet": [
+          {
+            "truck_id": "T1",
+            "capacity_kg": 10.0,
+            "cost_per_km_egp": 2.0,
+            "max_range_km": 17.0,
+            "active": true,
+            "status": "Active"
+          }
+        ],
+        "forecast_error": "none"
+      },
+      {
+        "id": "ga+aco",
+        "algorithms": {
+          "assignment": "ga",
+          "routing": "aco",
+          "ga": {
+            "pop_size": 40,
+            "generations": 80,
+            "crossover_rate": 0.8,
+            "mutation_rate": 0.15
+          },
+          "aco": {
+            "n_ants": 10,
+            "n_iterations": 25,
+            "alpha": 1.0,
+            "beta": 2.0,
+            "rho": 0.1,
+            "patience": 10,
+            "q": 1.0,
+            "elitist_weight": 1.0
+          }
+        },
+        "fleet": [
+          {
+            "truck_id": "T1",
+            "capacity_kg": 10.0,
+            "cost_per_km_egp": 2.0,
+            "max_range_km": 17.0,
+            "active": true,
+            "status": "Active"
+          }
+        ],
+        "forecast_error": "none"
+      }
+    ],
+    "constraints": {
+      "packing": "FillCapacity forward, reverse and separate-area packing",
+      "depot": "TRANSFER",
+      "max_trip_candidates_per_truck_per_packing": 128,
+      "exact_max_stops": 8,
+      "exact_max_comparisons": 24
+    },
+    "paired_baseline": "round_robin+nearest_neighbor",
+    "metric_definitions": {
+      "demand_kg": "Demand available to the planner in kg/day.",
+      "planned_collected_kg": "Scheduled pickups in kg.",
+      "uncollected_kg": "Planning demand left after scheduled pickups in kg.",
+      "coverage_pct": "Planned collected divided by planning demand, with 100% for zero demand.",
+      "distance_km": "Validated directed leg sum in km.",
+      "estimated_cost_egp": "Distance times declared truck rates in EGP, null if unsupported.",
+      "capacity_utilization_pct": "Planned kg divided by total dispatched payload, null for no dispatch.",
+      "trip_count": "Number of dispatched closed trips.",
+      "range_violations": "Count of trucks exceeding daily range during independent replay.",
+      "capacity_violations": "Count of overloaded trips during independent replay.",
+      "feasible": "Valid schedule with complete planning-demand coverage, encoded as 0 or 1.",
+      "runtime_seconds": "Planning and independent validation duration. Demand preparation and benchmark time are separate.",
+      "realized_collected_kg": "Simulated pickups against fixed reference demand in kg.",
+      "realized_uncollected_kg": "Reference demand left unserved in kg.",
+      "realized_coverage_pct": "Simulated served reference percentage, with 100% for zero demand.",
+      "realized_utilization_pct": "Simulated collection divided by total dispatched payload, null for no dispatch.",
+      "realized_fully_served": "Valid schedule serves all reference demand in frozen replay, encoded as 0 or 1."
+    },
+    "fixed_stop_sampling": {
+      "eligible_unique": 2,
+      "selected": [
+        [
+          "A1",
+          "A2"
+        ],
+        [
+          "A1"
+        ]
+      ],
+      "rule": "Unique valid end-to-end stop sets, largest first, then lexical. Same stops and seed for all solvers."
+    },
+    "assumptions": [
+      "Planned pickups cap simulated realized pickups. Routes, assignments, distance and costs remain frozen.",
+      "Stress variants are deterministic except forecast_error_uniform, which draws independent area multipliers U[0.8,1.2] with each trial seed.",
+      "Ranking prioritizes feasible fraction, then collected mass, then distance. Invalid trials are excluded from aggregates and ranking.",
+      "Exact results apply to fixed stop sets only. Fixture results use synthetic road distances."
+    ]
+  },
+  "trials": [
+    {
+      "variant": "round_robin+nearest_neighbor",
+      "seed": 42,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "6abaa4129a21e9da346cbeb194f7e68c3670dd1157dff4075e208829d2bfdb81",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.004038730000502255,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "round_robin+nearest_neighbor",
+      "seed": 43,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "6abaa4129a21e9da346cbeb194f7e68c3670dd1157dff4075e208829d2bfdb81",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.003921348000403668,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "round_robin+nearest_neighbor",
+      "seed": 44,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "6abaa4129a21e9da346cbeb194f7e68c3670dd1157dff4075e208829d2bfdb81",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.0038487589999931515,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "ga+nearest_neighbor",
+      "seed": 42,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "6abaa4129a21e9da346cbeb194f7e68c3670dd1157dff4075e208829d2bfdb81",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.019974522999291366,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "ga+nearest_neighbor",
+      "seed": 43,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "6abaa4129a21e9da346cbeb194f7e68c3670dd1157dff4075e208829d2bfdb81",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.020453926999834948,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "ga+nearest_neighbor",
+      "seed": 44,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "6abaa4129a21e9da346cbeb194f7e68c3670dd1157dff4075e208829d2bfdb81",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.020930218000103196,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "round_robin+aco",
+      "seed": 42,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "0c25856a131230be6d6db9d7982516babc2f2a3b0b13b4baa3b29e585ade00ba",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.008528880000085337,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "round_robin+aco",
+      "seed": 43,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "ddab829b305c63e0324e995ebc12313470fa1ad6abae06f2623f09f297b3ea00",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.008528451000529458,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "round_robin+aco",
+      "seed": 44,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "a82eb8bd57e654c0202b0961b0231973a249298e6fa461efda9509835bb3c4d9",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.008391683999434463,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "ga+aco",
+      "seed": 42,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "0c25856a131230be6d6db9d7982516babc2f2a3b0b13b4baa3b29e585ade00ba",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.025147521000690176,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "ga+aco",
+      "seed": 43,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "ddab829b305c63e0324e995ebc12313470fa1ad6abae06f2623f09f297b3ea00",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.02527200999975321,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    },
+    {
+      "variant": "ga+aco",
+      "seed": 44,
+      "state": "completed",
+      "valid": true,
+      "plan_sha256": "a82eb8bd57e654c0202b0961b0231973a249298e6fa461efda9509835bb3c4d9",
+      "planning": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "reference": [
+        {
+          "area_id": "A1",
+          "waste_kg": 12.0
+        },
+        {
+          "area_id": "A2",
+          "waste_kg": 4.0
+        }
+      ],
+      "metrics": {
+        "planned_collected_kg": 16.0,
+        "uncollected_kg": 0.0,
+        "coverage_pct": 100.0,
+        "distance_km": 17.0,
+        "estimated_cost_egp": 34.0,
+        "capacity_utilization_pct": 80.0,
+        "trip_count": 2,
+        "range_violations": 0,
+        "capacity_violations": 0,
+        "feasible": 1,
+        "demand_kg": 16.0,
+        "runtime_seconds": 0.024929301000156556,
+        "realized_collected_kg": 16.0,
+        "realized_uncollected_kg": 0.0,
+        "realized_coverage_pct": 100.0,
+        "realized_utilization_pct": 80.0,
+        "realized_fully_served": 1
+      },
+      "reason_codes": [],
+      "simulated_error_multipliers": {}
+    }
+  ],
+  "aggregates": {
+    "round_robin+nearest_neighbor": {
+      "demand_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "planned_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0
+      },
+      "distance_km": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 17.0,
+        "sample_std": 0.0,
+        "median": 17.0,
+        "minimum": 17.0,
+        "maximum": 17.0
+      },
+      "estimated_cost_egp": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 34.0,
+        "sample_std": 0.0,
+        "median": 34.0,
+        "minimum": 34.0,
+        "maximum": 34.0
+      },
+      "capacity_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "median": 80.0,
+        "minimum": 80.0,
+        "maximum": 80.0
+      },
+      "trip_count": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 2,
+        "sample_std": 0.0,
+        "median": 2,
+        "minimum": 2,
+        "maximum": 2
+      },
+      "range_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "capacity_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "feasible": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 1,
+        "sample_std": 0.0,
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      },
+      "runtime_seconds": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.003936279000299692,
+        "sample_std": 9.586159985640112e-05,
+        "median": 0.003921348000403668,
+        "minimum": 0.0038487589999931515,
+        "maximum": 0.004038730000502255
+      },
+      "realized_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "realized_uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0
+      },
+      "realized_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "median": 80.0,
+        "minimum": 80.0,
+        "maximum": 80.0
+      },
+      "realized_fully_served": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 1,
+        "sample_std": 0.0,
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      }
+    },
+    "ga+nearest_neighbor": {
+      "demand_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "planned_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0
+      },
+      "distance_km": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 17.0,
+        "sample_std": 0.0,
+        "median": 17.0,
+        "minimum": 17.0,
+        "maximum": 17.0
+      },
+      "estimated_cost_egp": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 34.0,
+        "sample_std": 0.0,
+        "median": 34.0,
+        "minimum": 34.0,
+        "maximum": 34.0
+      },
+      "capacity_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "median": 80.0,
+        "minimum": 80.0,
+        "maximum": 80.0
+      },
+      "trip_count": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 2,
+        "sample_std": 0.0,
+        "median": 2,
+        "minimum": 2,
+        "maximum": 2
+      },
+      "range_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "capacity_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "feasible": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 1,
+        "sample_std": 0.0,
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      },
+      "runtime_seconds": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.020452889333076502,
+        "sample_std": 0.00047784834540720843,
+        "median": 0.020453926999834948,
+        "minimum": 0.019974522999291366,
+        "maximum": 0.020930218000103196
+      },
+      "realized_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "realized_uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0
+      },
+      "realized_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "median": 80.0,
+        "minimum": 80.0,
+        "maximum": 80.0
+      },
+      "realized_fully_served": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 1,
+        "sample_std": 0.0,
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      }
+    },
+    "round_robin+aco": {
+      "demand_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "planned_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0
+      },
+      "distance_km": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 17.0,
+        "sample_std": 0.0,
+        "median": 17.0,
+        "minimum": 17.0,
+        "maximum": 17.0
+      },
+      "estimated_cost_egp": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 34.0,
+        "sample_std": 0.0,
+        "median": 34.0,
+        "minimum": 34.0,
+        "maximum": 34.0
+      },
+      "capacity_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "median": 80.0,
+        "minimum": 80.0,
+        "maximum": 80.0
+      },
+      "trip_count": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 2,
+        "sample_std": 0.0,
+        "median": 2,
+        "minimum": 2,
+        "maximum": 2
+      },
+      "range_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "capacity_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "feasible": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 1,
+        "sample_std": 0.0,
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      },
+      "runtime_seconds": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.00848300500001642,
+        "sample_std": 7.908659728817524e-05,
+        "median": 0.008528451000529458,
+        "minimum": 0.008391683999434463,
+        "maximum": 0.008528880000085337
+      },
+      "realized_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "realized_uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0
+      },
+      "realized_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "median": 80.0,
+        "minimum": 80.0,
+        "maximum": 80.0
+      },
+      "realized_fully_served": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 1,
+        "sample_std": 0.0,
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      }
+    },
+    "ga+aco": {
+      "demand_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "planned_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0
+      },
+      "distance_km": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 17.0,
+        "sample_std": 0.0,
+        "median": 17.0,
+        "minimum": 17.0,
+        "maximum": 17.0
+      },
+      "estimated_cost_egp": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 34.0,
+        "sample_std": 0.0,
+        "median": 34.0,
+        "minimum": 34.0,
+        "maximum": 34.0
+      },
+      "capacity_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "median": 80.0,
+        "minimum": 80.0,
+        "maximum": 80.0
+      },
+      "trip_count": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 2,
+        "sample_std": 0.0,
+        "median": 2,
+        "minimum": 2,
+        "maximum": 2
+      },
+      "range_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "capacity_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "feasible": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 1,
+        "sample_std": 0.0,
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      },
+      "runtime_seconds": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.025116277333533315,
+        "sample_std": 0.00017347763444949094,
+        "median": 0.025147521000690176,
+        "minimum": 0.024929301000156556,
+        "maximum": 0.02527200999975321
+      },
+      "realized_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 16.0,
+        "sample_std": 0.0,
+        "median": 16.0,
+        "minimum": 16.0,
+        "maximum": 16.0
+      },
+      "realized_uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 100.0,
+        "sample_std": 0.0,
+        "median": 100.0,
+        "minimum": 100.0,
+        "maximum": 100.0
+      },
+      "realized_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 80.0,
+        "sample_std": 0.0,
+        "median": 80.0,
+        "minimum": 80.0,
+        "maximum": 80.0
+      },
+      "realized_fully_served": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 1,
+        "sample_std": 0.0,
+        "median": 1,
+        "minimum": 1,
+        "maximum": 1
+      }
+    }
+  },
+  "paired_differences_from_baseline": {
+    "ga+nearest_neighbor": {
+      "demand_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "planned_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "distance_km": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "estimated_cost_egp": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "capacity_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "trip_count": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "range_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "capacity_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "feasible": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "runtime_seconds": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.01651661033277681,
+        "sample_std": 0.0005729999087100408,
+        "median": 0.01653257899943128,
+        "minimum": 0.01593579299878911,
+        "maximum": 0.017081459000110044
+      },
+      "realized_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_fully_served": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      }
+    },
+    "round_robin+aco": {
+      "demand_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "planned_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "distance_km": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "estimated_cost_egp": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "capacity_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "trip_count": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "range_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "capacity_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "feasible": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "runtime_seconds": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0045467259997167275,
+        "sample_std": 5.856907704843859e-05,
+        "median": 0.004542924999441311,
+        "minimum": 0.004490149999583082,
+        "maximum": 0.0046071030001257895
+      },
+      "realized_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_fully_served": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      }
+    },
+    "ga+aco": {
+      "demand_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "planned_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "distance_km": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "estimated_cost_egp": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "capacity_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "trip_count": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "range_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "capacity_violations": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "feasible": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      },
+      "runtime_seconds": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.021179998333233623,
+        "sample_std": 0.0001484724442436729,
+        "median": 0.02110879100018792,
+        "minimum": 0.021080542000163405,
+        "maximum": 0.02135066199934954
+      },
+      "realized_collected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_uncollected_kg": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_coverage_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_utilization_pct": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0.0,
+        "sample_std": 0.0,
+        "median": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0
+      },
+      "realized_fully_served": {
+        "n": 3,
+        "unavailable": 0,
+        "mean": 0,
+        "sample_std": 0.0,
+        "median": 0,
+        "minimum": 0,
+        "maximum": 0
+      }
+    }
+  },
+  "ranking": [
+    "ga+aco",
+    "ga+nearest_neighbor",
+    "round_robin+aco",
+    "round_robin+nearest_neighbor"
+  ],
+  "fixed_trip_benchmarks": [
+    {
+      "stops": [
+        "A1",
+        "A2"
+      ],
+      "seed": 42,
+      "exact": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "A2",
+          "TRANSFER"
+        ],
+        "distance_km": 9.0,
+        "runtime_seconds": 1.622299987502629e-05
+      },
+      "aco": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "A2",
+          "TRANSFER"
+        ],
+        "distance_km": 9.0,
+        "runtime_seconds": 0.010999744999935501
+      },
+      "nearest_neighbor": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "A2",
+          "TRANSFER"
+        ],
+        "distance_km": 9.0,
+        "runtime_seconds": 0.002254897000057099
+      },
+      "aco_gap_km": 0.0,
+      "aco_gap_pct": 0.0,
+      "nearest_neighbor_gap_km": 0.0,
+      "nearest_neighbor_gap_pct": 0.0,
+      "aco_convergence_km": [
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0
+      ],
+      "matrix_provenance": {
+        "kind": "fixture",
+        "source": "Hand-calculated two-area test fixture",
+        "detail": "Synthetic distances and demand",
+        "sha256": null
+      },
+      "scope": "fixed_trip_stop_set"
+    },
+    {
+      "stops": [
+        "A1",
+        "A2"
+      ],
+      "seed": 43,
+      "exact": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "A2",
+          "TRANSFER"
+        ],
+        "distance_km": 9.0,
+        "runtime_seconds": 7.671000275877304e-06
+      },
+      "aco": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "A2",
+          "TRANSFER"
+        ],
+        "distance_km": 9.0,
+        "runtime_seconds": 0.010668846999578818
+      },
+      "nearest_neighbor": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "A2",
+          "TRANSFER"
+        ],
+        "distance_km": 9.0,
+        "runtime_seconds": 0.0022824610005045542
+      },
+      "aco_gap_km": 0.0,
+      "aco_gap_pct": 0.0,
+      "nearest_neighbor_gap_km": 0.0,
+      "nearest_neighbor_gap_pct": 0.0,
+      "aco_convergence_km": [
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0
+      ],
+      "matrix_provenance": {
+        "kind": "fixture",
+        "source": "Hand-calculated two-area test fixture",
+        "detail": "Synthetic distances and demand",
+        "sha256": null
+      },
+      "scope": "fixed_trip_stop_set"
+    },
+    {
+      "stops": [
+        "A1",
+        "A2"
+      ],
+      "seed": 44,
+      "exact": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "A2",
+          "TRANSFER"
+        ],
+        "distance_km": 9.0,
+        "runtime_seconds": 8.150000212481245e-06
+      },
+      "aco": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "A2",
+          "TRANSFER"
+        ],
+        "distance_km": 9.0,
+        "runtime_seconds": 0.01095637600064947
+      },
+      "nearest_neighbor": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "A2",
+          "TRANSFER"
+        ],
+        "distance_km": 9.0,
+        "runtime_seconds": 0.0022640010001850897
+      },
+      "aco_gap_km": 0.0,
+      "aco_gap_pct": 0.0,
+      "nearest_neighbor_gap_km": 0.0,
+      "nearest_neighbor_gap_pct": 0.0,
+      "aco_convergence_km": [
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0,
+        9.0
+      ],
+      "matrix_provenance": {
+        "kind": "fixture",
+        "source": "Hand-calculated two-area test fixture",
+        "detail": "Synthetic distances and demand",
+        "sha256": null
+      },
+      "scope": "fixed_trip_stop_set"
+    },
+    {
+      "stops": [
+        "A1"
+      ],
+      "seed": 42,
+      "exact": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "TRANSFER"
+        ],
+        "distance_km": 8.0,
+        "runtime_seconds": 6.137000127637293e-06
+      },
+      "aco": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "TRANSFER"
+        ],
+        "distance_km": 8.0,
+        "runtime_seconds": 0.0019594699997469434
+      },
+      "nearest_neighbor": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "TRANSFER"
+        ],
+        "distance_km": 8.0,
+        "runtime_seconds": 0.0018594690000099945
+      },
+      "aco_gap_km": 0.0,
+      "aco_gap_pct": 0.0,
+      "nearest_neighbor_gap_km": 0.0,
+      "nearest_neighbor_gap_pct": 0.0,
+      "aco_convergence_km": [],
+      "matrix_provenance": {
+        "kind": "fixture",
+        "source": "Hand-calculated two-area test fixture",
+        "detail": "Synthetic distances and demand",
+        "sha256": null
+      },
+      "scope": "fixed_trip_stop_set"
+    },
+    {
+      "stops": [
+        "A1"
+      ],
+      "seed": 43,
+      "exact": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "TRANSFER"
+        ],
+        "distance_km": 8.0,
+        "runtime_seconds": 6.580000444955658e-06
+      },
+      "aco": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "TRANSFER"
+        ],
+        "distance_km": 8.0,
+        "runtime_seconds": 0.0018451550004101591
+      },
+      "nearest_neighbor": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "TRANSFER"
+        ],
+        "distance_km": 8.0,
+        "runtime_seconds": 0.0018429820001983899
+      },
+      "aco_gap_km": 0.0,
+      "aco_gap_pct": 0.0,
+      "nearest_neighbor_gap_km": 0.0,
+      "nearest_neighbor_gap_pct": 0.0,
+      "aco_convergence_km": [],
+      "matrix_provenance": {
+        "kind": "fixture",
+        "source": "Hand-calculated two-area test fixture",
+        "detail": "Synthetic distances and demand",
+        "sha256": null
+      },
+      "scope": "fixed_trip_stop_set"
+    },
+    {
+      "stops": [
+        "A1"
+      ],
+      "seed": 44,
+      "exact": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "TRANSFER"
+        ],
+        "distance_km": 8.0,
+        "runtime_seconds": 5.408999641076662e-06
+      },
+      "aco": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "TRANSFER"
+        ],
+        "distance_km": 8.0,
+        "runtime_seconds": 0.0018294029996468453
+      },
+      "nearest_neighbor": {
+        "route": [
+          "TRANSFER",
+          "A1",
+          "TRANSFER"
+        ],
+        "distance_km": 8.0,
+        "runtime_seconds": 0.0018411199998809025
+      },
+      "aco_gap_km": 0.0,
+      "aco_gap_pct": 0.0,
+      "nearest_neighbor_gap_km": 0.0,
+      "nearest_neighbor_gap_pct": 0.0,
+      "aco_convergence_km": [],
+      "matrix_provenance": {
+        "kind": "fixture",
+        "source": "Hand-calculated two-area test fixture",
+        "detail": "Synthetic distances and demand",
+        "sha256": null
+      },
+      "scope": "fixed_trip_stop_set"
+    }
+  ]
+}
